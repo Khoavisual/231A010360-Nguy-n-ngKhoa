@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Discovery App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+       
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-film"></i>
+                    <h1>Movie Discovery</h1>
+                </div>
+                <div class="theme-toggle">
+                    <span id="theme-label">Chế độ sáng</span>
+                    <label class="switch">
+                        <input type="checkbox" id="theme-toggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <main>
+           
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h2><i class="fas fa-search"></i> Tìm kiếm</h2>
+                    <div class="search-box">
+                        <input type="text" id="search-input" placeholder="Tìm kiếm phim...">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2><i class="fas fa-filter"></i> Lọc theo thể loại</h2>
+                    <div id="genre-filter"></div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2><i class="fas fa-info-circle"></i> Thông tin</h2>
+                    <p>Ứng dụng giúp bạn khám phá các bộ phim hay. Chọn thể loại và tìm kiếm theo tên.</p>
+                    <p class="movie-count">Tổng số phim: <span id="total-movies">0</span></p>
+                    <p class="movie-count">Đang hiển thị: <span id="displayed-movies">0</span></p>
+                </div>
+            </aside>
+
+          
+            <section class="main-content">
+                <div class="content-header">
+                    <h2>Danh sách phim</h2>
+                    <button id="reset-filters" class="reset-btn">
+                        <i class="fas fa-redo-alt"></i> Đặt lại bộ lọc
+                    </button>
+                </div>
+                
+                <div class="movies-grid" id="movies-container">
+                    
+                </div>
+            </section>
+        </main>
+
+        
+        <footer>
+            <p>Movie Discovery App &copy; 2026 | Ứng dụng khám phá phim yêu thích</p>
+        </footer>
+    </div>
+
+    
+    <div class="modal" id="movie-modal">
+        <div class="modal-content"><!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Discovery App</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-film"></i>
+                    <h1>Movie Discovery</h1>
+                </div>
+                <div class="theme-toggle">
+                    <span id="theme-label">Chế độ sáng</span>
+                    <label class="switch">
+                        <input type="checkbox" id="theme-toggle">
+                        <span class="slider"></span>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar-section">
+                    <h2><i class="fas fa-search"></i> Tìm kiếm</h2>
+                    <div class="search-box">
+                        <input type="text" id="search-input" placeholder="Tìm kiếm phim...">
+                        <i class="fas fa-search search-icon"></i>
+                    </div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2><i class="fas fa-filter"></i> Lọc theo thể loại</h2>
+                    <div id="genre-filter"></div>
+                </div>
+
+                <div class="sidebar-section">
+                    <h2><i class="fas fa-info-circle"></i> Thông tin</h2>
+                    <p>Ứng dụng giúp bạn khám phá các bộ phim hay. Chọn thể loại và tìm kiếm theo tên.</p>
+                    <p class="movie-count">Tổng số phim: <span id="total-movies">0</span></p>
+                    <p class="movie-count">Đang hiển thị: <span id="displayed-movies">0</span></p>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <section class="main-content">
+                <div class="content-header">
+                    <h2>Danh sách phim</h2>
+                    <button id="reset-filters" class="reset-btn">
+                        <i class="fas fa-redo-alt"></i> Đặt lại bộ lọc
+                    </button>
+                </div>
+                
+                <div class="movies-grid" id="movies-container">
+                    <!-- Movie cards will be inserted here by JavaScript -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Movie Discovery App &copy; 2023 | Ứng dụng khám phá phim yêu thích</p>
+        </footer>
+    </div>
+
+    <!-- Movie Detail Modal -->
+    <div class="modal" id="movie-modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" id="modal-body">
+                <!-- Modal content will be inserted here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
+            <span class="close-modal">&times;</span>
+            <div class="modal-body" id="modal-body">
+               
+            </div>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+<a href="https://docs.google.com/document/d/1fIRV9KQCoBR3Aj54HND13OxuAHdqRu9c/edit?usp=sharing&ouid=116963464045947727166&rtpof=true&sd=true">
+        🔗 Bài tập 30 trước đó
+      </a>
+
+
+</body>
+</html>
